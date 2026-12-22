@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Roja Sen</title>
+<link rel="stylesheet" href="static/css/fonts.css">
+<link rel="stylesheet" href="static/css/site.css">
+<script defer src="static/js/gsap.js"></script><script defer src="static/js/scroll.js"></script><script defer src="static/js/lenis.js"></script><script defer src="static/js/site.js"></script>
+</head>
+<body>
+<header>
+<a class="logo" href="index.html" aria-label="Roja Sen home">Roja Sen</a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav">
+
+<a href="index.html" >Home</a>
+
+<a href="about.html" >About</a>
+
+<a href="gallery.html" aria-current="page">Gallery</a>
+
+<a href="writing.html" >Writing</a>
+
+<a href="projects.html" >Projects</a>
+
+<a href="contact.html" >Contact <span>↗</span></a>
+
+</nav>
+</header>
+<main class="gallery">
+<h1>Gallery</h1>
+<div class="filters"><button aria-pressed="true">All</button><button aria-pressed="false">Paintings</button><button aria-pressed="false">Sketches</button><button aria-pressed="false">Digital</button><button aria-pressed="false">Photography</button></div>
+<div class="grid"><button class="art zoom reveal" data-category="Paintings" data-caption="In Full Bloom · Oil on canvas, 2025">
+<span><img src="static/images/0.jpg" alt="In Full Bloom"></span>
+<strong>In Full Bloom</strong>Oil on canvas, 2025</button><button class="art zoom reveal" data-category="Paintings" data-caption="The Long Way Home · Oil on linen, 2024">
+<span><img src="static/images/1.jpg" alt="The Long Way Home"></span>
+<strong>The Long Way Home</strong>Oil on linen, 2024</button><button class="art zoom reveal" data-category="Paintings" data-caption="Undercurrent · Acrylic on board, 2025">
+<span><img src="static/images/9.jpg" alt="Undercurrent"></span>
+<strong>Undercurrent</strong>Acrylic on board, 2025</button><button class="art zoom reveal" data-category="Sketches" data-caption="Field Notes · Ink and wash, 2024">
+<span><img src="static/images/study.jpg" alt="Field Notes"></span>
+<strong>Field Notes</strong>Ink and wash, 2024</button><button class="art zoom reveal" data-category="Photography" data-caption="Before the Rain · Digital photograph, 2025">
+<span><img src="static/images/5.jpg" alt="Before the Rain"></span>
+<strong>Before the Rain</strong>Digital photograph, 2025</button><button class="art zoom reveal" data-category="Digital" data-caption="Looking Back · Mixed media collage, 2024">
+<span><img src="static/images/2.jpg" alt="Looking Back"></span>
+<strong>Looking Back</strong>Mixed media collage, 2024</button><button class="art zoom reveal" data-category="Paintings" data-caption="Afternoon Heat · Acrylic on canvas, 2023">
+<span><img src="static/images/7.jpg" alt="Afternoon Heat"></span>
+<strong>Afternoon Heat</strong>Acrylic on canvas, 2023</button><button class="art zoom reveal" data-category="Photography" data-caption="Blue Distance · Digital photograph, 2023">
+<span><img src="static/images/6.jpg" alt="Blue Distance"></span>
+<strong>Blue Distance</strong>Digital photograph, 2023</button><button class="art zoom reveal" data-category="Digital" data-caption="Night Windows · Digital mixed media, 2025">
+<span><img src="static/images/sketch.jpg" alt="Night Windows"></span>
+<strong>Night Windows</strong>Digital mixed media, 2025</button></div>
+</main>
+<footer><span>© 2026 Roja Sen</span><a href="contact.html">Get in touch ↗</a></footer>
+<div id="cursor"></div>
+<dialog aria-label="Artwork preview"><button aria-label="Close preview">×</button><img alt=""><p></p></dialog>
+</body></html>
